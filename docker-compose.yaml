@@ -1,0 +1,12 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: estadistica_proyecto_app
+    ports:
+      - "8002:8000"
+    volumes:
+      - ./storage:/app/storage
+    environment:
+      - CSV_PATH=/app/storage/dataset.csv

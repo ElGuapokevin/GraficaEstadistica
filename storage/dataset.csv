@@ -1,0 +1,16 @@
+﻿producto,categoria,ventas,gastos,clientes,satisfaccion
+Café,Bebida,1200,450,80,4.5
+Té,Bebida,850,300,55,4.2
+Sandwich,Comida,1600,700,95,4.6
+Ensalada,Comida,980,420,60,4.1
+Jugo natural,Bebida,1100,380,72,4.4
+Hamburguesa,Comida,2100,950,120,4.7
+Pizza,Comida,2400,1100,135,4.8
+Postre,Dulce,760,250,48,4.3
+Galletas,Dulce,540,180,36,4.0
+Agua,Bebida,650,120,70,4.6
+Pasta,Comida,1750,800,90,4.5
+Helado,Dulce,900,310,65,4.4
+Limonada,Bebida,1050,290,78,4.3
+Tacos,Comida,1950,870,110,4.7
+Brownie,Dulce,690,230,44,4.2
